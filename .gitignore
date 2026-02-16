@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+build/
+dist/
+*.spec
+debug.log
+
+# Node
+node_modules/
+frontend/dist/
+.eslintcache
+
+# Project specific
+backend/uploads/
+backend/converted/
+uploads/
+converted/
+app_icon.png
+app_icon.ico
+gen_icon.py
+
+# OS
+.DS_Store
+Thumbs.db
